@@ -1,4 +1,4 @@
-# YOLO-WastDetect
+# YOLO-WasteDetect
 
 This repository provides the weights and scripts of YOLO models tested in the study *A Geometric and Deep Learning Reproducible Pipeline for Monitoring Floating Anthropogenic Debris in Urban Rivers Using In Situ Camera*.
 

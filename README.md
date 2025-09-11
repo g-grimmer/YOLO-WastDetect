@@ -9,13 +9,13 @@ It includes several variants of **YOLOv5, YOLOv8, and YOLOv11**, trained to dete
 
 These models are part of a reproducible methodology to **monitor riverine anthropogenic debris pollution with in situ cameras**, with applications ranging from **embedded devices (Raspberry Pi)** to **GPU server environments**.
 
-# 🚀 Features
+## 🚀 Features
 
 - Models architecture: **YOLOv5-n & -m, YOLOv8-n & -m, YOLOv11-n & -m**
 - Models weights
 - Training code
 
-# 🧠 Model Architecture
+## 🧠 Model Architecture
 
 The structure is divided into three main components: the backbone, responsible for extracting hierarchical features from the input image using a series of convolutional and pooling layers; the neck, which enhances feature aggregation across different scales (often using modules such as PANet or FPN in recent versions); and the head, which performs final object detection by predicting bounding boxes, objectness scores, and class probabilities. While the figure reflects a simplified backbone resembling early YOLO versions, the general structure remains consistent across modern versions such as YOLOv5, YOLOv8, and YOLOv11, with architectural refinements aimed at improving speed and accuracy.
 
@@ -71,6 +71,13 @@ The YOLO models in this repository were trained with the following configuration
 | 8  | yolov11m-30neg   | 112   | 24.692         | 549.80              | 1.82    | 0.936 | 0.720    | 0.929  | 0.922     |
 | 9  | yolov8n-cluster  | 26    | 0.679          | 142.33              | 7.03    | 0.608 | 0.318    | 0.562  | 0.757     |
 | 10 | yolov11m-cluster | 39    | 6.080          | 560.82              | 1.78    | 0.631 | 0.371    | 0.588  | 0.695     |
+
+
+<p align="center">
+  <img src="FIGURES/output.gif" alt="YOLO detection demo" width="1000"/>
+</p>
+
+The animation below shows the **YOLOv11-m model** running on a video sequence recorded on the Steingiessen river, detecting floating anthropogenic debris in real time.
 
 ---
 

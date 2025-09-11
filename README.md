@@ -21,5 +21,40 @@ The structure is divided into three main components: the backbone, responsible f
 
 ![YOLO architecture](FIGURES/fig4.yolo_archi.png)
 
-# 📂 Project Structure
+## ⚙️ Training Hyperparameters
+
+The YOLO models in this repository were trained with the following configuration:
+
+- **General**
+  - `epochs`: 200  
+  - `batch`: 32  
+  - `imgsz`: 1280  
+  - `device`: [0, 1] (2 GPUs)  
+  - `workers`: 8  
+
+- **Data**
+  - `data`: `train3.yaml` (the dataset will be made available later)  
+
+- **Augmentations**
+  - `flipud`: 0.5  
+  - `fliplr`: 0.5  
+  - `mosaic`: 1.0  
+  - `hsv_h`: 0.015  
+  - `hsv_s`: 0.7  
+  - `hsv_v`: 0.4  
+  - `perspective`: 0.0005  
+  - `scale`: 0.5  
+  - `shear`: 0.0  
+  - `translate`: 0.1  
+
+- **Optimization**
+  - `lr0`: 0.001  
+  - `lrf`: 0.2  
+  - `momentum`: 0.937  
+  - `weight_decay`: 0.0005  
+
+- **Callbacks**
+  - `patience`: 10 (early stopping if validation does not improve)  
+  - `cos_lr`: True (cosine learning rate scheduler)  
+
 

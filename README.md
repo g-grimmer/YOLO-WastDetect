@@ -15,6 +15,13 @@ These models are part of a reproducible methodology to **monitor riverine anthro
 - Models weights ([here to access them](https://cloud.live.unistra.fr/index.php/s/MLQKkXPDaHWZH7D))
 - Training code
 
+## 📂 Dataset Availability
+
+The training dataset used in this study is **available upon request**.  
+Please contact [romain.wenger@live-cnrs.unistra.fr](mailto:romain.wenger@live-cnrs.unistra.fr) to obtain access.  
+
+The dataset will be **publicly released** after the official publication of the research article.
+
 ## 🧠 Model Architecture
 
 The structure is divided into three main components: the backbone, responsible for extracting hierarchical features from the input image using a series of convolutional and pooling layers; the neck, which enhances feature aggregation across different scales (often using modules such as PANet or FPN in recent versions); and the head, which performs final object detection by predicting bounding boxes, objectness scores, and class probabilities. While the figure reflects a simplified backbone resembling early YOLO versions, the general structure remains consistent across modern versions such as YOLOv5, YOLOv8, and YOLOv11, with architectural refinements aimed at improving speed and accuracy.

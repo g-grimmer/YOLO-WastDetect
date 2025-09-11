@@ -57,4 +57,22 @@ The YOLO models in this repository were trained with the following configuration
   - `patience`: 10 (early stopping if validation does not improve)  
   - `cos_lr`: True (cosine learning rate scheduler)  
 
+---
 
+## 📜 Citation
+If you use this work, please cite:
+
+```
+@article{grimmer2025debris,
+title = {A geometric and deep learning reproducible pipeline for monitoring floating anthropogenic debris in urban rivers using in situ camera},
+journal = {Submitted},
+volume = {},
+pages = {},
+year = {2025},
+issn = {},
+doi = {},
+url = {},
+author = {Gauthier Grimmer and Romain Wenger and Clément Flint and Germain Forestier and Gilles Rixhon and Valentin Chardon}
+}
+
+```
